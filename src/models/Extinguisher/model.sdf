@@ -16,7 +16,9 @@
           <mesh>
             <uri>model://Extinguisher/meshes/Extinguisher.dae</uri>
           </mesh>
-        </geometry>
+        </geometry>  
+        <visibility_flags>0xFFFFFFFF</visibility_flags>
+
       </visual>
     </link>
   </model>
